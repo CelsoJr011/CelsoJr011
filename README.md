@@ -24,6 +24,7 @@ I work in **logistics operations** at a pharmaceutical distribution center in Su
 
 | Project | What it does |
 |---|---|
+| [⛽ flex-fuel-diary](https://github.com/CelsoJr011/flex-fuel-diary) | Fuel log for a flex car: km/L per tank, cost per km and ethanol or gasoline based on the car's own numbers, not just the 70% rule · EN/PT/FR · [demo](https://celsojr011.github.io/flex-fuel-diary/) |
 | [❄️ cold-chain-monitor](https://github.com/CelsoJr011/cold-chain-monitor) | Temperature logs for 2–8 °C medicine deliveries: excursions, missing data and a release / review / quarantine verdict with the reasons · EN/PT/FR · [demo](https://celsojr011.github.io/cold-chain-monitor/) |
 | [⚽ fan-season-tracker](https://github.com/CelsoJr011/fan-season-tracker) | Match diary and season stats for Ponte Preta and Barcelona: form, streaks, projection and a points race chart · EN/PT/FR · [demo](https://celsojr011.github.io/fan-season-tracker/) |
 | [💊 fefo-pharma-stock](https://github.com/CelsoJr011/fefo-pharma-stock) | Batch and expiry control for a pharma warehouse, with FEFO picking suggestions · EN/PT/FR · [demo](https://celsojr011.github.io/fefo-pharma-stock/) |
