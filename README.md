@@ -24,6 +24,7 @@ I work in **logistics operations** at a pharmaceutical distribution center in Su
 
 | Project | What it does |
 |---|---|
+| [📦 invoice-load-check](https://github.com/CelsoJr011/invoice-load-check) | Truck load check against invoices before dispatch: shortages, overages, wrong batches and damage, with a release / hold verdict and a blind count mode · EN/PT/FR · [demo](https://celsojr011.github.io/invoice-load-check/) |
 | [⛽ flex-fuel-diary](https://github.com/CelsoJr011/flex-fuel-diary) | Fuel log for a flex car: km/L per tank, cost per km and ethanol or gasoline based on the car's own numbers, not just the 70% rule · EN/PT/FR · [demo](https://celsojr011.github.io/flex-fuel-diary/) |
 | [❄️ cold-chain-monitor](https://github.com/CelsoJr011/cold-chain-monitor) | Temperature logs for 2–8 °C medicine deliveries: excursions, missing data and a release / review / quarantine verdict with the reasons · EN/PT/FR · [demo](https://celsojr011.github.io/cold-chain-monitor/) |
 | [⚽ fan-season-tracker](https://github.com/CelsoJr011/fan-season-tracker) | Match diary and season stats for Ponte Preta and Barcelona: form, streaks, projection and a points race chart · EN/PT/FR · [demo](https://celsojr011.github.io/fan-season-tracker/) |
