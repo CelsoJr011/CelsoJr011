@@ -24,6 +24,8 @@ I work in **logistics operations** at a pharmaceutical distribution center in Su
 
 | Project | What it does |
 |---|---|
+| [🔧 car-service-planner](https://github.com/CelsoJr011/car-service-planner) | Maintenance planner for one car: every service due by km or by time, whichever comes first, with a severe use schedule and a 12-month cost forecast · EN/PT/FR · [demo](https://celsojr011.github.io/car-service-planner/) |
+| [🪪 driver-registry](https://github.com/CelsoJr011/driver-registry) | Driver and vehicle registry for a distribution center: documents, expiry dates and gate clearance with the reason, plus routes by distance from the DC · EN/PT/FR · [demo](https://celsojr011.github.io/driver-registry/) |
 | [🏆 league-table-simulator](https://github.com/CelsoJr011/league-table-simulator) | Run-in simulator with the real Série B 2026 and LaLiga 2025/26 clubs: type the last results and see the table move, with tie-breakers, the new Série B playoff and what is already mathematically decided · EN/PT/FR · [demo](https://celsojr011.github.io/league-table-simulator/) |
 | [📦 invoice-load-check](https://github.com/CelsoJr011/invoice-load-check) | Truck load check against invoices before dispatch: shortages, overages, wrong batches and damage, with a release / hold verdict and a blind count mode · EN/PT/FR · [demo](https://celsojr011.github.io/invoice-load-check/) |
 | [⛽ flex-fuel-diary](https://github.com/CelsoJr011/flex-fuel-diary) | Fuel log for a flex car: km/L per tank, cost per km and ethanol or gasoline based on the car's own numbers, not just the 70% rule · EN/PT/FR · [demo](https://celsojr011.github.io/flex-fuel-diary/) |
